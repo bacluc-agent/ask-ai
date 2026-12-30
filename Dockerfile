@@ -1,5 +1,5 @@
 # renovate: datasource=docker depName=alpine
-ARG ALPINE_VERSION=3.25.0
+ARG ALPINE_VERSION=3.25.1
 
 FROM alpine:${ALPINE_VERSION}
 
